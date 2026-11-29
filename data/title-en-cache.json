@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T20:08:54.749Z",
+  "updatedAt": "2026-11-29T20:34:51.931Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -642,6 +642,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/107287-ana-y-los-lobos",
       "checkedAt": "2026-09-30T22:22:30.447Z"
+    },
+    "anneezero|alejandromonteverde": {
+      "filmTitle": "Année Zéro",
+      "director": "Alejandro Monteverde",
+      "titleEn": "ZERO A.D.: The Birth Of Christ",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-11-29T20:37:27.160Z"
     },
     "anniecolere|blandinelenoir": {
       "filmTitle": "ANNIE COLERE",
@@ -1456,6 +1463,13 @@
       "source": "AlloCine original title",
       "checkedAt": "2026-07-20T14:36:57.178Z"
     },
+    "bloodytennis|nikiaschryssos": {
+      "filmTitle": "Bloody Tennis",
+      "director": "Nikias Chryssos",
+      "titleEn": "Bloody Tennis",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-11-29T20:37:27.160Z"
+    },
     "blowout|briandepalma": {
       "filmTitle": "Blow Out",
       "director": "Brian De Palma",
@@ -1863,6 +1877,13 @@
       "titleEn": "Casino",
       "source": "AlloCine original title",
       "checkedAt": "2026-07-20T20:00:48.385Z"
+    },
+    "casinoroyale|martincampbell": {
+      "filmTitle": "Casino Royale",
+      "director": "Martin Campbell",
+      "titleEn": "Casino Royale",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-11-29T20:37:27.160Z"
     },
     "casquedor|jacquesbecker": {
       "filmTitle": "Casque d'or",
@@ -12721,6 +12742,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/72083-muerte-de-un-ciclista",
       "checkedAt": "2026-07-28T03:41:27.507Z"
+    },
+    "mortouvif|samraimi": {
+      "filmTitle": "Mort ou vif",
+      "director": "Sam Raimi",
+      "titleEn": "The Quick and the Dead",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-11-29T20:37:27.160Z"
     },
     "motyrorencontreavecdescineastesautochtonesdubresil|rahalfred": {
       "filmTitle": "Motyrõ : Rencontre Avec Des Cinéastes Autochtones Du Brésil",
