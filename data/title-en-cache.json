@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T20:34:51.931Z",
+  "updatedAt": "2026-12-01T02:13:39.308Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -1234,6 +1234,13 @@
       "source": "No confident TMDB match",
       "tmdbPath": "",
       "checkedAt": "2026-07-20T08:47:31.999Z"
+    },
+    "behemoth|tonygilroy": {
+      "filmTitle": "Behemoth!",
+      "director": "Tony Gilroy",
+      "titleEn": "Behemoth!",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-01T02:17:47.893Z"
     },
     "beignetsdetomatesvertes|jonavnet": {
       "filmTitle": "Beignets de tomates vertes",
@@ -5426,6 +5433,13 @@
       "source": "AlloCine original title",
       "checkedAt": "2026-10-28T13:03:15.813Z"
     },
+    "imposters|calebjphillips": {
+      "filmTitle": "Imposters",
+      "director": "Caleb J. Phillips",
+      "titleEn": "Imposters",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-01T02:17:47.893Z"
+    },
     "inaviolentnature2|nathanielwilsonchrisnash": {
       "filmTitle": "In A Violent Nature 2",
       "director": "Nathaniel Wilson, Chris Nash",
@@ -5579,6 +5593,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/947502-in-waves",
       "checkedAt": "2026-07-20T08:25:18.618Z"
+    },
+    "iplayrocky|peterfarrelly": {
+      "filmTitle": "I Play Rocky",
+      "director": "Peter Farrelly",
+      "titleEn": "I Play Rocky",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-01T02:17:47.893Z"
     },
     "irisbreyxgiuliafois|": {
       "filmTitle": "Iris Brey x Giulia Foïs",
@@ -9817,6 +9838,13 @@
       "source": "No confident TMDB match",
       "tmdbPath": "",
       "checkedAt": "2026-07-30T09:07:35.982Z"
+    },
+    "lesfillesdudocteurmarch|gretagerwig": {
+      "filmTitle": "Les Filles du Docteur March",
+      "director": "Greta Gerwig",
+      "titleEn": "Little Women",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-01T02:17:47.893Z"
     },
     "lesfilmslaureatsdufestivalgirogirocortoaparis|antonioromagnolilouisdouillezanastasiafalileieva": {
       "filmTitle": "Les Films Lauréats du Festival GiroGiroCorto à Paris",
@@ -17807,6 +17835,13 @@
       "tmdbPath": "",
       "checkedAt": "2026-07-20T08:47:31.999Z"
     },
+    "violentnight2|tommywirkola": {
+      "filmTitle": "Violent Night 2",
+      "director": "Tommy Wirkola",
+      "titleEn": "Violent Night 2",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-01T02:17:47.893Z"
+    },
     "virages|alinesutercelinecarridroit": {
       "filmTitle": "Virages",
       "director": "Aline Suter, Céline Carridroit",
@@ -17948,6 +17983,13 @@
       "source": "No confident TMDB match",
       "tmdbPath": "",
       "checkedAt": "2026-10-03T16:22:35.456Z"
+    },
+    "vpourvendetta|jamesmcteigue": {
+      "filmTitle": "V pour Vendetta",
+      "director": "James McTeigue",
+      "titleEn": "V for Vendetta",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-01T02:17:47.893Z"
     },
     "wakeinfright|tedkotcheff": {
       "filmTitle": "WAKE IN FRIGHT",
