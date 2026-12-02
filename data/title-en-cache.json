@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T02:13:39.308Z",
+  "updatedAt": "2026-12-02T02:40:52.004Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -452,6 +452,13 @@
       "titleEn": "Looking for Mr. Goodbar",
       "source": "AlloCine original title",
       "checkedAt": "2026-07-20T14:36:57.178Z"
+    },
+    "alestdeden|eliakazan": {
+      "filmTitle": "A l'est d'Eden",
+      "director": "Elia Kazan",
+      "titleEn": "East of Eden",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-02T02:44:55.366Z"
     },
     "alibabaetles40voleurs|jacquesbecker": {
       "filmTitle": "Ali Baba et les 40 voleurs",
@@ -3480,6 +3487,13 @@
       "source": "AlloCine original title",
       "checkedAt": "2026-10-23T17:15:08.801Z"
     },
+    "drag|ravivullmangregyagolnitzer": {
+      "filmTitle": "Drag",
+      "director": "Raviv Ullman, Greg Yagolnitzer",
+      "titleEn": "Drag",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-02T02:44:55.366Z"
+    },
     "dreamingwalls|mayaduverdieramelievanelmbt": {
       "filmTitle": "Dreaming Walls",
       "director": "Maya Duverdier, Amélie van Elmbt",
@@ -3672,6 +3686,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/189996-edouard-et-caroline",
       "checkedAt": "2026-09-22T17:02:29.303Z"
+    },
+    "edwardauxmainsdargent|timburton": {
+      "filmTitle": "Edward aux mains d'argent",
+      "director": "Tim Burton",
+      "titleEn": "Edward Scissorhands",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-02T02:44:55.366Z"
     },
     "eephuslederniertourdepiste|carsonlund": {
       "filmTitle": "Eephus, le dernier tour de piste",
@@ -6151,6 +6172,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/1233702-keiko-kishi-une-femme-libre",
       "checkedAt": "2026-09-03T11:21:04.598Z"
+    },
+    "kickon|nickkozakis": {
+      "filmTitle": "Kick On",
+      "director": "Nick Kozakis",
+      "titleEn": "Kick On",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-02T02:44:55.366Z"
     },
     "kikilapetitesorciere|hayaomiyazaki": {
       "filmTitle": "Kiki la petite sorcière",
@@ -9262,6 +9290,13 @@
       "source": "AlloCine original title",
       "checkedAt": "2026-10-01T13:25:00.116Z"
     },
+    "leproces|wellesorson": {
+      "filmTitle": "Le Proces",
+      "director": "WELLES Orson",
+      "titleEn": "The Trial",
+      "source": "Previous showtimes",
+      "checkedAt": "2026-12-02T02:44:55.366Z"
+    },
     "lequaidesbrumes|marcelcarne": {
       "filmTitle": "Le Quai des brumes",
       "director": "Marcel Carné",
@@ -11965,6 +12000,13 @@
       "source": "No confident TMDB match",
       "tmdbPath": "",
       "checkedAt": "2026-09-21T22:01:28.705Z"
+    },
+    "manhattan|woodyallen": {
+      "filmTitle": "Manhattan",
+      "director": "Woody Allen",
+      "titleEn": "Manhattan",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-02T02:44:55.366Z"
     },
     "manuitchezmaud|ericrohmer": {
       "filmTitle": "Ma nuit chez Maud",
@@ -16734,6 +16776,13 @@
       "tmdbPath": "",
       "checkedAt": "2026-09-09T16:44:07.348Z"
     },
+    "thetreeoflife|terrencemalick": {
+      "filmTitle": "The Tree of Life",
+      "director": "Terrence Malick",
+      "titleEn": "The Tree of Life",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-02T02:44:55.366Z"
+    },
     "thetrumanshow|peterweir": {
       "filmTitle": "The Truman Show",
       "director": "Peter Weir",
@@ -17112,6 +17161,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/147581-trois-chambres-a-manhattan",
       "checkedAt": "2026-08-31T22:56:26.422Z"
+    },
+    "tueursnes|oliverstone": {
+      "filmTitle": "Tueurs nés",
+      "director": "Oliver Stone",
+      "titleEn": "Natural Born Killers",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-02T02:44:55.366Z"
     },
     "tuezcharleyvarrick|donsiegel": {
       "filmTitle": "Tuez Charley Varrick!",
@@ -18210,6 +18266,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/11878",
       "checkedAt": "2026-08-31T22:56:26.422Z"
+    },
+    "youcanseeeverything|nathanfielderlanceoppenheim": {
+      "filmTitle": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "titleEn": "You Can See Everything",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-02T02:44:55.366Z"
     },
     "yourmonster|carolinelindy": {
       "filmTitle": "Your Monster",
