@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T02:40:52.004Z",
+  "updatedAt": "2026-12-03T07:29:41.203Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -1631,6 +1631,13 @@
       "source": "AlloCine original title",
       "checkedAt": "2026-07-20T20:00:48.385Z"
     },
+    "breeder|alexgoyetteii": {
+      "filmTitle": "Breeder",
+      "director": "Alex Goyette (II)",
+      "titleEn": "Breeder",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-03T07:34:21.773Z"
+    },
     "bref2rencontreaveclequipedulivre|": {
       "filmTitle": "bref.2, rencontre avec l’équipe du livre",
       "director": "",
@@ -1684,6 +1691,13 @@
       "source": "No confident TMDB match",
       "tmdbPath": "",
       "checkedAt": "2026-09-29T13:00:27.215Z"
+    },
+    "buddy|casperkelly": {
+      "filmTitle": "Buddy",
+      "director": "Casper Kelly",
+      "titleEn": "Buddy",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-03T07:34:21.773Z"
     },
     "buenavistasocialclub|wenderswim": {
       "filmTitle": "Buena Vista Social Club",
@@ -13851,6 +13865,13 @@
       "source": "AlloCine original title",
       "checkedAt": "2026-08-10T13:48:26.704Z"
     },
+    "patheticfallacy|adamegyptmortimer": {
+      "filmTitle": "Pathetic Fallacy",
+      "director": "Adam Egypt Mortimer",
+      "titleEn": "Pathetic Fallacy",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-03T07:34:21.773Z"
+    },
     "patouilleetmomolescontesdelaforet|collectif": {
       "filmTitle": "Patouille Et Momo Les Contes De La Foret",
       "director": "Collectif",
@@ -16140,6 +16161,13 @@
       "tmdbPath": "/movie/28874",
       "checkedAt": "2026-08-26T13:20:19.030Z"
     },
+    "sunshine|dannyboyle": {
+      "filmTitle": "Sunshine",
+      "director": "Danny Boyle",
+      "titleEn": "Sunshine",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-03T07:34:21.773Z"
+    },
     "superasticot|": {
       "filmTitle": "Superasticot",
       "director": "",
@@ -16503,6 +16531,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/846716",
       "checkedAt": "2026-07-20T20:00:48.385Z"
+    },
+    "theholiday|nancymeyers": {
+      "filmTitle": "The Holiday",
+      "director": "Nancy Meyers",
+      "titleEn": "The Holiday",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-03T07:34:21.773Z"
     },
     "theholyboy|paolostrippoli": {
       "filmTitle": "The Holy Boy",
@@ -18180,6 +18215,13 @@
       "titleEn": "Winnie The Pooh",
       "source": "AlloCine original title",
       "checkedAt": "2026-08-26T13:20:19.030Z"
+    },
+    "winterbreak|alexanderpayne": {
+      "filmTitle": "Winter Break",
+      "director": "Alexander Payne",
+      "titleEn": "The Holdovers",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-03T07:34:21.773Z"
     },
     "witness|peterweir": {
       "filmTitle": "Witness",
