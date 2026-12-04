@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T07:29:41.203Z",
+  "updatedAt": "2026-12-04T07:57:46.823Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -899,6 +899,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/1093650-beyond-paper",
       "checkedAt": "2026-10-01T06:03:26.385Z"
+    },
+    "audeladureel|kenrussell": {
+      "filmTitle": "Au-delà du réel",
+      "director": "Ken Russell",
+      "titleEn": "Altered States",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-04T08:00:56.054Z"
     },
     "audition|takashimiike": {
       "filmTitle": "AUDITION",
@@ -2794,6 +2801,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/11299",
       "checkedAt": "2026-07-20T20:00:48.385Z"
+    },
+    "crawlers|angelgomezhernandez": {
+      "filmTitle": "Crawlers",
+      "director": "Angel Gómez Hernández",
+      "titleEn": "Crawlers",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-04T08:00:56.054Z"
     },
     "creepshow|georgearomero": {
       "filmTitle": "Creepshow",
@@ -15235,6 +15249,13 @@
       "titleEn": "Rita et Crocodile",
       "source": "AlloCine original title",
       "checkedAt": "2026-07-20T08:25:18.618Z"
+    },
+    "river|joshuagiuliano": {
+      "filmTitle": "River",
+      "director": "Joshua Giuliano",
+      "titleEn": "River",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-04T08:00:56.054Z"
     },
     "rivieresansretour|ottopremingerjeannegulesco": {
       "filmTitle": "Rivière sans retour",
