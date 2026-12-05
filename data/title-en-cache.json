@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T07:57:46.823Z",
+  "updatedAt": "2026-12-05T20:33:06.549Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -8785,6 +8785,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/19548-le-grand-restaurant",
       "checkedAt": "2026-09-09T11:29:49.347Z"
+    },
+    "legrinch|ronhoward": {
+      "filmTitle": "Le Grinch",
+      "director": "Ron Howard",
+      "titleEn": "Dr. Seuss' How The Grinch Stole Christmas",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-05T20:35:56.576Z"
     },
     "legruffalo|jakobschuhmaxlang": {
       "filmTitle": "Le Gruffalo",
@@ -18140,6 +18147,13 @@
       "titleEn": "War Requiem",
       "source": "AlloCine original title",
       "checkedAt": "2026-07-20T08:25:18.618Z"
+    },
+    "wattstax|melstuart": {
+      "filmTitle": "Wattstax",
+      "director": "Mel Stuart",
+      "titleEn": "Wattstax",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-05T20:35:56.576Z"
     },
     "weedeaters|callumdevlin": {
       "filmTitle": "Weed Eaters",
