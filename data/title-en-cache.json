@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T20:33:06.549Z",
+  "updatedAt": "2026-12-06T07:39:06.036Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -8785,6 +8785,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/19548-le-grand-restaurant",
       "checkedAt": "2026-09-09T11:29:49.347Z"
+    },
+    "legrinch|petercandelandyarrowcheney": {
+      "filmTitle": "Le Grinch",
+      "director": "Peter Candeland, Yarrow Cheney",
+      "titleEn": "Dr. Seuss' How The Grinch Stole Christmas",
+      "source": "Previous showtimes",
+      "checkedAt": "2026-12-06T07:43:14.412Z"
     },
     "legrinch|ronhoward": {
       "filmTitle": "Le Grinch",
