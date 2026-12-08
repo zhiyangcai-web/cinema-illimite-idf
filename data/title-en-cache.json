@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T07:39:06.036Z",
+  "updatedAt": "2026-12-08T18:33:56.478Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -7070,6 +7070,13 @@
       "tmdbPath": "",
       "checkedAt": "2026-09-29T05:50:38.985Z"
     },
+    "lalaland|chazelledamien": {
+      "filmTitle": "La La Land",
+      "director": "CHAZELLE Damien",
+      "titleEn": "La La Land",
+      "source": "Previous showtimes",
+      "checkedAt": "2026-12-08T18:37:46.707Z"
+    },
     "lalaland|damienchazelle": {
       "filmTitle": "La La Land",
       "director": "Damien Chazelle",
@@ -11499,6 +11506,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/589026-linda-veut-du-poulet",
       "checkedAt": "2026-09-11T16:33:32.278Z"
+    },
+    "lindaveutdupoulet|maltachiara": {
+      "filmTitle": "Linda Veut Du Poulet",
+      "director": "MALTA Chiara",
+      "titleEn": "Chicken for Linda!",
+      "source": "Previous showtimes",
+      "checkedAt": "2026-12-08T18:37:46.707Z"
     },
     "linnocence|hirokazukoreeda": {
       "filmTitle": "L'Innocence",
