@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T18:33:56.478Z",
+  "updatedAt": "2026-12-09T11:30:18.127Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -626,6 +626,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/999160-angelo-dans-la-foret-mysterieuse",
       "checkedAt": "2026-07-21T03:51:08.662Z"
+    },
+    "angrybirdslagrandeenvolee|johnrice": {
+      "filmTitle": "Angry Birds - La grande envolée",
+      "director": "John Rice",
+      "titleEn": "The Angry Birds Movie 3",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-09T11:34:00.272Z"
     },
     "animorigolo|myriamschott": {
       "filmTitle": "Animo Rigolo",
@@ -8301,6 +8308,13 @@
       "tmdbPath": "/movie/4935",
       "checkedAt": "2026-09-04T11:23:49.773Z"
     },
+    "lechateauambulant|miyazakihayao": {
+      "filmTitle": "Le Chateau Ambulant",
+      "director": "MIYAZAKI Hayao",
+      "titleEn": "Howl's Moving Castle",
+      "source": "Previous showtimes",
+      "checkedAt": "2026-12-09T11:34:00.272Z"
+    },
     "lechateaudelaraignee|akirakurosawa": {
       "filmTitle": "Le château de l'araignée",
       "director": "Akira Kurosawa",
@@ -14201,6 +14215,13 @@
       "tmdbPath": "/movie/2786-pierrot-le-fou",
       "checkedAt": "2026-07-20T20:00:48.385Z"
     },
+    "pillion|harrylighton": {
+      "filmTitle": "Pillion",
+      "director": "Harry Lighton",
+      "titleEn": "Pillion",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-09T11:34:00.272Z"
+    },
     "pina|wimwenders": {
       "filmTitle": "Pina",
       "director": "Wim Wenders",
@@ -15995,6 +16016,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/1476614",
       "checkedAt": "2026-08-03T20:02:32.577Z"
+    },
+    "soudainletedernier|josephlmankiewicz": {
+      "filmTitle": "Soudain l'été dernier",
+      "director": "Joseph L. Mankiewicz",
+      "titleEn": "Suddenly Last Summer",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-09T11:34:00.272Z"
     },
     "soudainpresenteparryusukehamaguchivirginieefira|": {
       "filmTitle": "Soudain · Présenté Par Ryusuke Hamaguchi & Virginie Efira",
