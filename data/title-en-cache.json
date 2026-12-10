@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T11:30:18.127Z",
+  "updatedAt": "2026-12-10T03:09:00.096Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -10385,6 +10385,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/258128-prick-och-flack-pa-flacken",
       "checkedAt": "2026-07-20T08:25:18.618Z"
+    },
+    "lesnouvellesmesaventuresdecliffbooth|davidfincher": {
+      "filmTitle": "Les Nouvelles Mésaventures de Cliff Booth",
+      "director": "David Fincher",
+      "titleEn": "The Further Mis-Adventures Of Cliff Booth",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-10T03:12:03.884Z"
     },
     "lesnuitsdecabiria|federicofellini": {
       "filmTitle": "Les Nuits de Cabiria",
