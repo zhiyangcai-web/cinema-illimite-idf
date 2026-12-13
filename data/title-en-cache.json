@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T15:12:04.696Z",
+  "updatedAt": "2026-12-13T04:30:52.513Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -6082,6 +6082,13 @@
       "titleEn": "Jumanji: Welcome to the Jungle",
       "source": "AlloCine original title",
       "checkedAt": "2026-08-03T10:08:38.000Z"
+    },
+    "jumanjibienvenuedansnotremonde|jakekasdan": {
+      "filmTitle": "Jumanji : Bienvenue dans notre monde",
+      "director": "Jake Kasdan",
+      "titleEn": "Jumanji: Open World",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-13T04:34:28.355Z"
     },
     "jumpers|danielchong": {
       "filmTitle": "Jumpers",
