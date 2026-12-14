@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T04:30:52.513Z",
+  "updatedAt": "2026-12-14T14:13:57.972Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -4053,6 +4053,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/83761",
       "checkedAt": "2026-07-27T19:59:18.827Z"
+    },
+    "etlextraterrestre|stevenspielberg": {
+      "filmTitle": "E.T. l'extra-terrestre",
+      "director": "Steven Spielberg",
+      "titleEn": "E.T. The Extra-Terrestrial",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-14T14:16:25.618Z"
     },
     "etpourquelquesdollarsdeplus|sergioleone": {
       "filmTitle": "Et pour quelques dollars de plus",
@@ -11305,6 +11312,13 @@
       "titleEn": "The Man Who Shot Liberty Valance",
       "source": "AlloCine original title",
       "checkedAt": "2026-08-17T19:02:56.014Z"
+    },
+    "lhommequivoulutetreroi|johnhuston": {
+      "filmTitle": "L'Homme qui voulut être roi",
+      "director": "John Huston",
+      "titleEn": "The Man Who Would Be King",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-14T14:16:25.618Z"
     },
     "lidealiste|francisfordcoppola": {
       "filmTitle": "L'Idéaliste",
