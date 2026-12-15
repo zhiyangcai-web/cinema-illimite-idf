@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:13:57.972Z",
+  "updatedAt": "2026-12-15T13:58:46.478Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -446,6 +446,13 @@
       "tmdbPath": "",
       "checkedAt": "2026-10-02T22:20:58.781Z"
     },
+    "alamericaine|alfredhitchcock": {
+      "filmTitle": "À l'américaine",
+      "director": "Alfred Hitchcock",
+      "titleEn": "Champagne",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
+    },
     "alarecherchedemistergoodbar|richardbrooks": {
       "filmTitle": "A la recherche de Mister Goodbar",
       "director": "Richard Brooks",
@@ -459,6 +466,13 @@
       "titleEn": "East of Eden",
       "source": "AlloCine original title",
       "checkedAt": "2026-12-02T02:44:55.366Z"
+    },
+    "alestdeshanghai|alfredhitchcock": {
+      "filmTitle": "À l'est de Shanghaï",
+      "director": "Alfred Hitchcock",
+      "titleEn": "Rich and Strange",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
     },
     "alibabaetles40voleurs|jacquesbecker": {
       "filmTitle": "Ali Baba et les 40 voleurs",
@@ -2035,6 +2049,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/602424-chantage",
       "checkedAt": "2026-08-31T22:56:26.422Z"
+    },
+    "chantage|alfredhitchcock": {
+      "filmTitle": "Chantage",
+      "director": "Alfred Hitchcock",
+      "titleEn": "Blackmail",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
     },
     "chantonssouslapluie|stanleydonengenekelly": {
       "filmTitle": "Chantons sous la pluie",
@@ -3855,6 +3876,13 @@
       "tmdbPath": "/movie/771077-en-corps",
       "checkedAt": "2026-09-28T23:22:01.230Z"
     },
+    "enemy|denisvilleneuve": {
+      "filmTitle": "Enemy",
+      "director": "Denis Villeneuve",
+      "titleEn": "Enemy",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
+    },
     "enfantsdepalestinedeuxhistoiresdecisjordanie|mohamedmesbahshaymaawawdeh": {
       "filmTitle": "Enfants de Palestine – Deux histoires de Cisjordanie",
       "director": "Mohamed Mesbah, Shayma' Awawdeh",
@@ -4639,6 +4667,13 @@
       "tmdbPath": "/movie/940721-1-0",
       "checkedAt": "2026-09-30T12:41:52.201Z"
     },
+    "gonegirl|davidfincher": {
+      "filmTitle": "Gone Girl",
+      "director": "David Fincher",
+      "titleEn": "Gone Girl",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
+    },
     "goodbyedragoninn|tsaimingliang": {
       "filmTitle": "Goodbye, Dragon Inn",
       "director": "Tsai Ming-liang",
@@ -5005,6 +5040,13 @@
       "titleEn": "Milk",
       "source": "AlloCine original title",
       "checkedAt": "2026-09-30T12:41:52.201Z"
+    },
+    "hautepegre|ernstlubitsch": {
+      "filmTitle": "Haute pègre",
+      "director": "Ernst Lubitsch",
+      "titleEn": "Trouble in paradise",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
     },
     "hautesolitudejeanzayprisonnierpolitique|laurentveray": {
       "filmTitle": "Haute solitude, Jean Zay prisonnier politique",
@@ -9499,6 +9541,13 @@
       "tmdbPath": "/movie/15370",
       "checkedAt": "2026-07-20T08:38:51.835Z"
     },
+    "les39marches|alfredhitchcock": {
+      "filmTitle": "Les 39 marches",
+      "director": "Alfred Hitchcock",
+      "titleEn": "The 39 Steps",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
+    },
     "les400coups|francoistruffaut": {
       "filmTitle": "Les 400 coups",
       "director": "François Truffaut",
@@ -10082,6 +10131,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/1278263-les-graines-du-figuier-sauvage",
       "checkedAt": "2026-07-20T08:38:51.835Z"
+    },
+    "lesgrandesesperances|davidlean": {
+      "filmTitle": "Les Grandes espérances",
+      "director": "David Lean",
+      "titleEn": "Great Expectations",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
     },
     "lesgrandesvacancesdecowboyetindien|vincentpatarstephaneaubier": {
       "filmTitle": "Les Grandes Vacances De Cowboy Et Indien",
@@ -11760,6 +11816,13 @@
       "titleEn": "Lolita",
       "source": "AlloCine original title",
       "checkedAt": "2026-08-12T07:57:06.083Z"
+    },
+    "lombredundoute|alfredhitchcock": {
+      "filmTitle": "L'Ombre d'un doute",
+      "director": "Alfred Hitchcock",
+      "titleEn": "Shadow of a Doubt",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
     },
     "longlegs|osgoodperkins": {
       "filmTitle": "Longlegs",
@@ -15732,6 +15795,13 @@
       "tmdbPath": "/movie/10653-the-seven-year-itch",
       "checkedAt": "2026-08-26T20:07:38.782Z"
     },
+    "serenadeatrois|ernstlubitsch": {
+      "filmTitle": "Sérénade à trois",
+      "director": "Ernst Lubitsch",
+      "titleEn": "Design for Living",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
+    },
     "seulelavie|adriangoiginger": {
       "filmTitle": "Seule La Vie",
       "director": "Adrian Goiginger",
@@ -16871,6 +16941,13 @@
       "tmdbPath": "",
       "checkedAt": "2026-08-28T22:25:48.726Z"
     },
+    "theskingame|alfredhitchcock": {
+      "filmTitle": "The Skin Game",
+      "director": "Alfred Hitchcock",
+      "titleEn": "The Skin Game",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
+    },
     "thesocialreckoning|aaronsorkin": {
       "filmTitle": "The Social Reckoning",
       "director": "Aaron Sorkin",
@@ -17862,6 +17939,13 @@
       "source": "No confident TMDB match",
       "tmdbPath": "",
       "checkedAt": "2026-10-02T05:45:38.044Z"
+    },
+    "unticketpourdeux|johnhughes": {
+      "filmTitle": "Un Ticket pour deux",
+      "director": "John Hughes",
+      "titleEn": "Planes, Trains and Automobiles",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-15T14:02:46.170Z"
     },
     "untiltheorchidblooms|polenly": {
       "filmTitle": "Until The Orchid Blooms",
