@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T08:37:09.800Z",
+  "updatedAt": "2026-12-17T13:12:02.881Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -8338,6 +8338,13 @@
       "titleEn": "The Cat In The Hat",
       "source": "AlloCine original title",
       "checkedAt": "2026-11-25T21:47:17.921Z"
+    },
+    "lechatchapeaute|ericarivinojaalessandrocarloni": {
+      "filmTitle": "Le Chat Chapeauté",
+      "director": "Erica Rivinoja, Alessandro Carloni",
+      "titleEn": "The Cat In The Hat",
+      "source": "Previous showtimes",
+      "checkedAt": "2026-12-17T13:14:38.158Z"
     },
     "lechatdescarpates|delphinekreuter": {
       "filmTitle": "Le chat des Carpates",
