@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T13:12:02.881Z",
+  "updatedAt": "2026-12-19T12:16:14.587Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -5705,6 +5705,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/947502-in-waves",
       "checkedAt": "2026-07-20T08:25:18.618Z"
+    },
+    "ipcressdangerimmediat|sidneyjfurie": {
+      "filmTitle": "Ipcress - Danger immédiat",
+      "director": "Sidney J. Furie",
+      "titleEn": "The Ipcress File",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-19T12:18:38.637Z"
     },
     "iplayrocky|peterfarrelly": {
       "filmTitle": "I Play Rocky",
@@ -16764,6 +16771,13 @@
       "titleEn": "The Last of England",
       "source": "AlloCine original title",
       "checkedAt": "2026-07-20T08:25:18.618Z"
+    },
+    "thelastpickpocketinnewyork|noahsegan": {
+      "filmTitle": "The Last Pickpocket in New York ",
+      "director": "Noah Segan",
+      "titleEn": "The Only Living Pickpocket In New York",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-19T12:18:38.637Z"
     },
     "thelastviking|andersthomasjensen": {
       "filmTitle": "The Last Viking",
