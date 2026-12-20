@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T12:16:14.587Z",
+  "updatedAt": "2026-12-20T21:39:20.456Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -4883,6 +4883,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/1315405-hanami",
       "checkedAt": "2026-07-20T08:25:18.618Z"
+    },
+    "hannahetsessoeurs|woodyallen": {
+      "filmTitle": "Hannah et ses soeurs",
+      "director": "Woody Allen",
+      "titleEn": "Hannah And Her Sisters",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-20T21:41:29.901Z"
     },
     "hantise|georgecukor": {
       "filmTitle": "Hantise",
