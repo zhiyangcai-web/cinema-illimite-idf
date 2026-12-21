@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T21:39:20.456Z",
+  "updatedAt": "2026-12-21T05:45:19.730Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -1383,6 +1383,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/1312311-billie-melody",
       "checkedAt": "2026-08-26T20:07:38.782Z"
+    },
+    "billyelliot|daldrystephen": {
+      "filmTitle": "Billy Elliot",
+      "director": "DALDRY Stephen",
+      "titleEn": "Billy Elliot",
+      "source": "Previous showtimes",
+      "checkedAt": "2026-12-21T05:48:42.473Z"
     },
     "billyelliot|stephendaldry": {
       "filmTitle": "Billy Elliot",
@@ -3779,6 +3786,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/42721",
       "checkedAt": "2026-07-20T14:36:57.178Z"
+    },
+    "elementairemoncherlockholmes|thomeberhardt": {
+      "filmTitle": "Élémentaire, mon cher... Lock Holmes",
+      "director": "Thom Eberhardt",
+      "titleEn": "Without a Clue",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-21T05:48:42.473Z"
     },
     "elementofcrime|larsvontrier": {
       "filmTitle": "Element of crime",
@@ -7105,6 +7119,13 @@
       "titleEn": "The Wild Bunch",
       "source": "AlloCine original title",
       "checkedAt": "2026-08-31T22:56:26.422Z"
+    },
+    "laiglesestenvole|johnsturges": {
+      "filmTitle": "L'Aigle s'est envolé",
+      "director": "John Sturges",
+      "titleEn": "The Eagle Has Landed",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-21T05:48:42.473Z"
     },
     "laileoulacuisse|claudezidi": {
       "filmTitle": "L'Aile ou la cuisse",
