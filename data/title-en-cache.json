@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T05:45:19.730Z",
+  "updatedAt": "2026-12-21T15:30:08.147Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -2016,6 +2016,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/3426-cesar-et-rosalie",
       "checkedAt": "2026-08-15T18:50:45.147Z"
+    },
+    "cestlafauteario|stanleydonen": {
+      "filmTitle": "C'est La faute à Rio",
+      "director": "Stanley Donen",
+      "titleEn": "Blame it on Rio",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-21T15:32:30.918Z"
     },
     "cestpaslataillequicompte127|": {
       "filmTitle": "C'Est Pas La Taille Qui Compte  #127",
@@ -9382,6 +9389,13 @@
       "titleEn": "The Swimmer",
       "source": "AlloCine original title",
       "checkedAt": "2026-07-29T19:48:12.519Z"
+    },
+    "leplusescrocdesdeux|frankoz": {
+      "filmTitle": "Le Plus escroc des deux",
+      "director": "Frank Oz",
+      "titleEn": "Dirty Rotten Scoundrels",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-21T15:32:30.918Z"
     },
     "lepointdenonretour|johnboorman": {
       "filmTitle": "Le Point de non-retour",
@@ -17933,6 +17947,13 @@
       "titleEn": "Death Wish",
       "source": "AlloCine original title",
       "checkedAt": "2026-08-06T14:39:13.235Z"
+    },
+    "unmortenpleineforme|bryanforbes": {
+      "filmTitle": "Un Mort en pleine forme",
+      "director": "Bryan Forbes",
+      "titleEn": "The Wrong Box",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-21T15:32:30.918Z"
     },
     "unpetitairdefamille|": {
       "filmTitle": "UN PETIT AIR DE FAMILLE",
