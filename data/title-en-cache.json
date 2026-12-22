@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T00:39:59.278Z",
+  "updatedAt": "2026-12-22T14:07:42.150Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -677,6 +677,13 @@
       "titleEn": "ZERO A.D.: The Birth Of Christ",
       "source": "AlloCine original title",
       "checkedAt": "2026-11-29T20:37:27.160Z"
+    },
+    "annette|leoscarax": {
+      "filmTitle": "Annette",
+      "director": "Leos Carax",
+      "titleEn": "Annette",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
     },
     "anniecolere|blandinelenoir": {
       "filmTitle": "ANNIE COLERE",
@@ -2450,6 +2457,13 @@
       "titleEn": "Clueless",
       "source": "AlloCine original title",
       "checkedAt": "2026-11-28T20:11:43.192Z"
+    },
+    "clunybrownlafolleingenue|ernstlubitsch": {
+      "filmTitle": "Cluny Brown (La Folle ingénue)",
+      "director": "Ernst Lubitsch",
+      "titleEn": "Cluny Brown",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
     },
     "coco|leeunkrich": {
       "filmTitle": "COCO",
@@ -5996,6 +6010,13 @@
       "source": "AlloCine original title",
       "checkedAt": "2026-11-18T20:38:46.846Z"
     },
+    "jeuneetinnocent|alfredhitchcock": {
+      "filmTitle": "Jeune et innocent",
+      "director": "Alfred Hitchcock",
+      "titleEn": "Young and Innocent",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
+    },
     "jeunepublic|": {
       "filmTitle": "Jeune Public",
       "director": "",
@@ -6923,6 +6944,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/1151265-la-fille-dans-les-nuages",
       "checkedAt": "2026-07-20T14:36:57.178Z"
+    },
+    "lafillederyan|davidlean": {
+      "filmTitle": "La Fille de Ryan",
+      "director": "David Lean",
+      "titleEn": "Ryan's Daughter",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
     },
     "lafilledukonbini|yuhoishibashi": {
       "filmTitle": "La Fille du Konbini",
@@ -8459,6 +8487,13 @@
       "tmdbPath": "",
       "checkedAt": "2026-09-21T22:01:28.705Z"
     },
+    "lecielpeutattendre|ernstlubitsch": {
+      "filmTitle": "Le Ciel peut attendre",
+      "director": "Ernst Lubitsch",
+      "titleEn": "Heaven can Wait",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
+    },
     "lecinequizdelepee|": {
       "filmTitle": "Le Ciné-Quiz De L'Epée 🔍",
       "director": "",
@@ -9790,6 +9825,13 @@
       "tmdbPath": "/movie/40751",
       "checkedAt": "2026-09-24T17:16:54.778Z"
     },
+    "leschantsdemandrin|ameurzaimecherabah": {
+      "filmTitle": "Les Chants De Mandrin",
+      "director": "AMEUR-ZAIMECHE Rabah",
+      "titleEn": "Smugglers' Songs",
+      "source": "Previous showtimes",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
+    },
     "leschantsdemandrin|rabahameurzaimeche": {
       "filmTitle": "Les Chants de Mandrin",
       "director": "Rabah Ameur-Zaïmeche",
@@ -9959,6 +10001,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/1661926",
       "checkedAt": "2026-09-11T11:28:43.478Z"
+    },
+    "lesenchaines|alfredhitchcock": {
+      "filmTitle": "Les Enchaînés",
+      "director": "Alfred Hitchcock",
+      "titleEn": "Notorious",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
     },
     "lesenfantsduparadis|marcelcarne": {
       "filmTitle": "Les Enfants du Paradis",
@@ -12707,6 +12756,20 @@
       "source": "AlloCine original title",
       "checkedAt": "2026-10-27T05:13:55.894Z"
     },
+    "meurtre|alfredhitchcock": {
+      "filmTitle": "Meurtre",
+      "director": "Alfred Hitchcock",
+      "titleEn": "Murder!",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
+    },
+    "meurtremysterieuxamanhattan|woodyallen": {
+      "filmTitle": "Meurtre mystérieux à Manhattan",
+      "director": "Woody Allen",
+      "titleEn": "Manhattan Murder Mystery",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
+    },
     "meurtresencascade|jonathandemme": {
       "filmTitle": "Meurtres en cascade",
       "director": "Jonathan Demme",
@@ -13334,6 +13397,13 @@
       "tmdbPath": "/movie/588524-nina-et-le-secret-du-herisson",
       "checkedAt": "2026-07-21T14:28:11.531Z"
     },
+    "ninotchka|ernstlubitsch": {
+      "filmTitle": "Ninotchka",
+      "director": "Ernst Lubitsch",
+      "titleEn": "Ninotchka",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
+    },
     "nivueniconnue|marcfitoussi": {
       "filmTitle": "Ni vue, ni connue",
       "director": "Marc Fitoussi",
@@ -13603,6 +13673,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/641700-nuit-cherie",
       "checkedAt": "2026-10-02T22:20:58.781Z"
+    },
+    "numero17|alfredhitchcock": {
+      "filmTitle": "Numéro 17",
+      "director": "Alfred Hitchcock",
+      "titleEn": "Number 17",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
     },
     "nymphomaniacvolume1|larsvontrier": {
       "filmTitle": "Nymphomaniac - Volume 1",
@@ -13894,6 +13971,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/695839",
       "checkedAt": "2026-08-19T18:57:13.147Z"
+    },
+    "panicroom|davidfincher": {
+      "filmTitle": "Panic Room",
+      "director": "David Fincher",
+      "titleEn": "Panic Room",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
     },
     "panique|julienduvivier": {
       "filmTitle": "Panique",
@@ -14729,6 +14813,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/588917-princesse-dragon",
       "checkedAt": "2026-07-21T03:51:08.662Z"
+    },
+    "prisoners|denisvilleneuve": {
+      "filmTitle": "Prisoners",
+      "director": "Denis Villeneuve",
+      "titleEn": "Prisoners",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
     },
     "professeuryamamotopartalaretraite|kazuhirosoda": {
       "filmTitle": "Professeur Yamamoto part à la retraite",
@@ -16864,6 +16955,13 @@
       "titleEn": "The Machinist",
       "source": "AlloCine original title",
       "checkedAt": "2026-09-27T12:08:57.990Z"
+    },
+    "themanxman|alfredhitchcock": {
+      "filmTitle": "The Manxman",
+      "director": "Alfred Hitchcock",
+      "titleEn": "The Manxman",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-22T14:11:50.256Z"
     },
     "themask|chuckrussell": {
       "filmTitle": "THE MASK",
