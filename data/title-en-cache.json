@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T14:07:42.150Z",
+  "updatedAt": "2026-12-25T13:53:37.931Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -4787,6 +4787,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/964831-grand-paris",
       "checkedAt": "2026-08-29T07:09:20.616Z"
+    },
+    "grantorino|clinteastwood": {
+      "filmTitle": "Gran Torino",
+      "director": "Clint Eastwood",
+      "titleEn": "Gran Torino",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-25T13:56:19.540Z"
     },
     "grease|randalkleiser": {
       "filmTitle": "Grease",
