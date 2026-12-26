@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T13:53:37.931Z",
+  "updatedAt": "2026-12-26T05:58:07.497Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -934,6 +934,13 @@
       "titleEn": "Altered States",
       "source": "AlloCine original title",
       "checkedAt": "2026-12-04T08:00:56.054Z"
+    },
+    "audeladureel|russellken": {
+      "filmTitle": "Au Dela Du Reel",
+      "director": "RUSSELL Ken",
+      "titleEn": "Altered States",
+      "source": "Previous showtimes",
+      "checkedAt": "2026-12-26T06:02:23.279Z"
     },
     "audition|takashimiike": {
       "filmTitle": "AUDITION",
@@ -7960,6 +7967,13 @@
       "titleEn": "Last Seduction",
       "source": "AlloCine original title",
       "checkedAt": "2026-07-28T03:41:27.507Z"
+    },
+    "lasvegasparano|gillianterry": {
+      "filmTitle": "Las Vegas Parano",
+      "director": "GILLIAN Terry",
+      "titleEn": "Fear and Loathing in Las Vegas",
+      "source": "Previous showtimes",
+      "checkedAt": "2026-12-26T06:02:23.279Z"
     },
     "lasvegasparano|terrygilliam": {
       "filmTitle": "Las Vegas parano",
