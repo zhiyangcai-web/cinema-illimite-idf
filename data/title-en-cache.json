@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:58:07.497Z",
+  "updatedAt": "2026-12-26T13:12:27.883Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -16639,6 +16639,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/4689",
       "checkedAt": "2026-07-20T08:25:18.618Z"
+    },
+    "tabloid|dannyboyle": {
+      "filmTitle": "Tabloïd",
+      "director": "Danny Boyle",
+      "titleEn": "Ink",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-26T13:15:00.108Z"
     },
     "tadlexplorateuretlalampemagique|enriquegato": {
       "filmTitle": "Tad L' Explorateur Et La Lampe Magique",
