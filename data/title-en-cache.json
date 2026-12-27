@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T13:12:27.883Z",
+  "updatedAt": "2026-12-27T13:24:44.143Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -11994,6 +11994,13 @@
       "source": "No confident TMDB match",
       "tmdbPath": "",
       "checkedAt": "2026-09-16T04:55:57.531Z"
+    },
+    "lordofwar|andrewniccol": {
+      "filmTitle": "Lord of War",
+      "director": "Andrew Niccol",
+      "titleEn": "Lord of War",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-27T13:26:56.435Z"
     },
     "lorieparty2026aucinema|tristancarne": {
       "filmTitle": "LORIE PARTY 2026 AU CINEMA",
