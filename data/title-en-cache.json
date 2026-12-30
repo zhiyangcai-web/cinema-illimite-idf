@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T06:35:50.289Z",
+  "updatedAt": "2026-12-30T23:29:51.637Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -6598,6 +6598,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/166-la-boum",
       "checkedAt": "2026-07-20T08:25:18.618Z"
+    },
+    "labyrinthe|jimhenson": {
+      "filmTitle": "Labyrinthe",
+      "director": "Jim Henson",
+      "titleEn": "Labyrinth",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-30T23:34:13.345Z"
     },
     "lacageauxrossignols|jeandreville": {
       "filmTitle": "La Cage aux rossignols",
@@ -16794,6 +16801,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/29702-tenebre",
       "checkedAt": "2026-08-13T02:51:39.490Z"
+    },
+    "terminator|jamescameron": {
+      "filmTitle": "Terminator",
+      "director": "James Cameron",
+      "titleEn": "The Terminator",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-30T23:34:13.345Z"
     },
     "test|sammcconnell": {
       "filmTitle": "Test",
