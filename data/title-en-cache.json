@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T07:13:14.593Z",
+  "updatedAt": "2026-12-30T06:35:50.289Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -8354,6 +8354,13 @@
       "source": "No confident TMDB match",
       "checkedAt": "2026-08-03T15:21:06.126Z"
     },
+    "lecanardeur|michaelcimino": {
+      "filmTitle": "Le Canardeur",
+      "director": "Michael Cimino",
+      "titleEn": "Thunderbolt and Lightfoot",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-30T06:38:41.868Z"
+    },
     "lecapitalismeestilleproblemeoulasolution|": {
       "filmTitle": "Le capitalisme est-il le problème ou la solution ?",
       "director": "",
@@ -13896,6 +13903,13 @@
       "titleEn": "The Death Of Robin Hood",
       "source": "AlloCine original title",
       "checkedAt": "2026-07-20T08:25:18.618Z"
+    },
+    "onoda10000nuitsdanslajungle|arthurharari": {
+      "filmTitle": "Onoda - 10 000 nuits dans la jungle",
+      "director": "Arthur Harari",
+      "titleEn": "Onoda: 10,000 Nights in the Jungle",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-30T06:38:41.868Z"
     },
     "onoda10000nuitsdanslajungle|harariarthur": {
       "filmTitle": "Onoda - 10 000 Nuits Dans La Jungle",
