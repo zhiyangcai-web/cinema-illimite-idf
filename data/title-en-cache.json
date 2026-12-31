@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T23:29:51.637Z",
+  "updatedAt": "2026-12-31T19:53:51.775Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -1840,6 +1840,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/398818-call-me-by-your-name",
       "checkedAt": "2026-07-20T08:32:35.381Z"
+    },
+    "callmequeen|emilyatef": {
+      "filmTitle": "Call Me Queen",
+      "director": "Emily Atef",
+      "titleEn": "Call Me Queen",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-31T19:56:33.856Z"
     },
     "calmeblanc|phillipnoyce": {
       "filmTitle": "Calme Blanc",
@@ -16824,6 +16831,13 @@
       "source": "TMDB English page",
       "tmdbPath": "/movie/1383172-ministranci",
       "checkedAt": "2026-09-08T11:26:32.486Z"
+    },
+    "thebaltimoronsnoelabaltimore|jayduplass": {
+      "filmTitle": "The Baltimorons - Noël à Baltimore",
+      "director": "Jay Duplass",
+      "titleEn": "The Baltimorons",
+      "source": "AlloCine original title",
+      "checkedAt": "2026-12-31T19:56:33.856Z"
     },
     "theblackhouse|yoshimitsumorita": {
       "filmTitle": "The Black House",
