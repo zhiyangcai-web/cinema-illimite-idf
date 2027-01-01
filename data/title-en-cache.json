@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T19:53:51.775Z",
+  "updatedAt": "2027-01-01T06:59:41.751Z",
   "entries": {
     "|": {
       "filmTitle": "",
@@ -16838,6 +16838,13 @@
       "titleEn": "The Baltimorons",
       "source": "AlloCine original title",
       "checkedAt": "2026-12-31T19:56:33.856Z"
+    },
+    "thebaltimoronsnoelabaltimore|jaydyplass": {
+      "filmTitle": "The Baltimorons Noel A Baltimore",
+      "director": "Jay Dyplass",
+      "titleEn": "The Baltimorons",
+      "source": "Previous showtimes",
+      "checkedAt": "2027-01-01T07:03:59.087Z"
     },
     "theblackhouse|yoshimitsumorita": {
       "filmTitle": "The Black House",
